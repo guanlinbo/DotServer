@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/DotDesk_Server.dir/main.cpp.o CMakeFiles/DotDesk_Server.dir/Signalingserver.cpp.o -o DotDesk_Server  libuSockets.a -lssl -lcrypto -lz -luv -lpthread 

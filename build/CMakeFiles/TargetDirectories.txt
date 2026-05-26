@@ -1,0 +1,4 @@
+/home/dtros/DotDesk_Server/build/CMakeFiles/uSockets.dir
+/home/dtros/DotDesk_Server/build/CMakeFiles/DotDesk_Server.dir
+/home/dtros/DotDesk_Server/build/CMakeFiles/edit_cache.dir
+/home/dtros/DotDesk_Server/build/CMakeFiles/rebuild_cache.dir
